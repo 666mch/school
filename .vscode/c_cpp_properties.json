@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "win",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/Develop/keshe/opencv/build/x64/mingw/install/include",//根据自己的opencv目录修改
+                "D:/Develop/keshe/opencv/build/x64/mingw/install/include/opencv2"//根据自己的opencv目录修改，确保目录下面有h文件
+            ],
+            "defines": [],
+            "compilerPath": "D:\\mingw\\MinGW\\bin\\g++.exe",//根据自己c++的mingw目录修改
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "${default}"
+        }
+    ],
+    "version": 4
+}
